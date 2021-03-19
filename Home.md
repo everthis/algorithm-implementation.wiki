@@ -5,3 +5,8 @@ greedy is a specific kind of DP, and DP is a general greedy.
 greedy -> local optimization
 dp -> global optimization
 ```
+
+QuickSelect:
+time complexity: O(n), worst case: O(n ^ 2)
+
+[https://stackoverflow.com/questions/56940793/quickselect-time-complexity-explained](https://stackoverflow.com/questions/56940793/quickselect-time-complexity-explained)
