@@ -10,3 +10,5 @@ QuickSelect:
 time complexity: O(n), worst case: O(n ^ 2)
 
 [https://stackoverflow.com/questions/56940793/quickselect-time-complexity-explained](https://stackoverflow.com/questions/56940793/quickselect-time-complexity-explained)
+
+Math.pow(x, y) time complexity: O(log2(y))
